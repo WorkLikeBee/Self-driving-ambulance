@@ -1,0 +1,8 @@
+# ============================================================
+# CircuitPython Settings
+# Copy to settings.toml and fill in your details
+# ============================================================
+
+CIRCUITPY_WIFI_SSID = "YourWiFiName"
+CIRCUITPY_WIFI_PASSWORD = "YourWiFiPassword"
+SERVER_URL = "http://YOUR_SERVER_IP:5001"
