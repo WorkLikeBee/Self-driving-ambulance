@@ -12,6 +12,29 @@ A WiFi-controlled autonomous ambulance built on an Adafruit Itsy Bitsy M4. A Rea
 
 **Full flow:** flip the switch → open the dashboard → click **New Call** → fill in the form → ambulance beeps, drives the route, avoids obstacles → arrival chime → status resets to Idle.
 
+### Dashboard State Changes
+
+![Dashboard going Dispatched → En Route → Arrived → Idle](docs/state-changes.gif)
+
+### Hardware Run
+
+![Ambulance driving its route](docs/demo.gif)
+
+The car receives a dispatch over WiFi, reports `en_route` to the server, executes the route, and announces arrival. Serial console output from a real run:
+
+![CircuitPython serial console during a dispatch](docs/console-output.png)
+
+```
+Connecting to WiFi: Tylikcat
+WiFi connected! IP: 10.114.98.234
+=== WiFi Mode — Waiting for dispatch ===
+DISPATCH → 123 Main St
+Status sent: en_route → 200
+Step 1: Forward → Step 2: Turn right → Step 3: Forward
+Step 4: Turn left → Step 5: Forward to destination
+Arrived at destination!
+```
+
 ---
 
 ## Architecture
